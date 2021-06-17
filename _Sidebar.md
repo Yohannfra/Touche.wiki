@@ -1,1 +1,1 @@
-test
+Assembly guide
